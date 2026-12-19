@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*-venv/
+outputs/
+renders/
+*.npz
+*.mp4
+*.blend
+*.blend1
+.DS_Store

@@ -1,0 +1,667 @@
+{
+  "idle_vram_mib": 491,
+  "runs": {
+    "ballet": {
+      "exit_code": 0,
+      "wall_seconds": 16.647,
+      "peak_vram_mib": 1588,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 3240, \"time\": 10.8, \"seconds\": 10.278293206999933, \"edge_p99\": 1.149039387702942, \"edge_max\": 2.1644175052642822, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 1.3002392734051682e-05, \"stretching\": 0.1541229486465454, \"bending\": 0.03654409945011139, \"gravity\": 3.2236623764038086, \"body_contact\": 0.001743584987707436, \"body_friction\": 4.676510070567019e-05, \"cloth_contact\": 0.0002285107912030071, \"cloth_friction\": 2.4912125809350982e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3300, \"time\": 11.0, \"seconds\": 10.339587547000065, \"edge_p99\": 1.150965929031372, \"edge_max\": 2.151689291000366, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 8.6730733528384e-06, \"stretching\": 0.15559327602386475, \"bending\": 0.036494363099336624, \"gravity\": 3.2274603843688965, \"body_contact\": 0.0018540638266131282, \"body_friction\": 3.157714309054427e-05, \"cloth_contact\": 0.00025797239504754543, \"cloth_friction\": 1.4200728401192464e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3360, \"time\": 11.200000000000001, \"seconds\": 10.401564237999992, \"edge_p99\": 1.1496586799621582, \"edge_max\": 2.1335535049438477, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 6.778515853511635e-06, \"stretching\": 0.1546991765499115, \"bending\": 0.03710673749446869, \"gravity\": 3.2158541679382324, \"body_contact\": 0.0018111668759956956, \"body_friction\": 2.5814024411374703e-05, \"cloth_contact\": 0.00026920734671875834, \"cloth_friction\": 1.7267793737119064e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3420, \"time\": 11.4, \"seconds\": 10.462222488999942, \"edge_p99\": 1.1480083465576172, \"edge_max\": 2.128859519958496, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 4.085695763933472e-06, \"stretching\": 0.15064272284507751, \"bending\": 0.03762631490826607, \"gravity\": 3.209228515625, \"body_contact\": 0.0017967207822948694, \"body_friction\": 1.913615778903477e-05, \"cloth_contact\": 0.00024103625037241727, \"cloth_friction\": 1.0621175533742644e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3480, \"time\": 11.600000000000001, \"seconds\": 10.523732894999966, \"edge_p99\": 1.1473459005355835, \"edge_max\": 2.1309995651245117, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 4.6117133933876175e-06, \"stretching\": 0.14997754991054535, \"bending\": 0.03734711557626724, \"gravity\": 3.1894965171813965, \"body_contact\": 0.0017300494946539402, \"body_friction\": 2.0462859538383782e-05, \"cloth_contact\": 0.0002335691824555397, \"cloth_friction\": 1.3567621863330714e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3540, \"time\": 11.8, \"seconds\": 10.587157402000003, \"edge_p99\": 1.1477649211883545, \"edge_max\": 2.126136541366577, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 6.472346285590902e-06, \"stretching\": 0.15011461079120636, \"bending\": 0.03666321933269501, \"gravity\": 3.181036949157715, \"body_contact\": 0.0017430160660296679, \"body_friction\": 2.0366172975627705e-05, \"cloth_contact\": 0.00023699243320152164, \"cloth_friction\": 1.1558753612916917e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3600, \"time\": 12.0, \"seconds\": 10.646699614999989, \"edge_p99\": 1.1453295946121216, \"edge_max\": 2.129685878753662, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 2.923970441770507e-06, \"stretching\": 0.14743337035179138, \"bending\": 0.03704315796494484, \"gravity\": 3.186007499694824, \"body_contact\": 0.0017165890894830227, \"body_friction\": 1.5620156773366034e-05, \"cloth_contact\": 0.00023555160441901535, \"cloth_friction\": 6.28630414212239e-06}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3660, \"time\": 12.200000000000001, \"seconds\": 10.707409568999992, \"edge_p99\": 1.1426217555999756, \"edge_max\": 2.1226236820220947, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 2.459335291860043e-06, \"stretching\": 0.1433691382408142, \"bending\": 0.03724216669797897, \"gravity\": 3.171760320663452, \"body_contact\": 0.001700376276858151, \"body_friction\": 1.4479137462330982e-05, \"cloth_contact\": 0.00022986088879406452, \"cloth_friction\": 5.867971594852861e-06}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3720, \"time\": 12.4, \"seconds\": 10.765054512000006, \"edge_p99\": 1.1394124031066895, \"edge_max\": 2.1042582988739014, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 2.69402926278417e-06, \"stretching\": 0.13853754103183746, \"bending\": 0.03731432929635048, \"gravity\": 3.1621060371398926, \"body_contact\": 0.0017660354496911168, \"body_friction\": 3.4799853892764077e-05, \"cloth_contact\": 0.00021524771000258625, \"cloth_friction\": 1.1457854270702228e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3780, \"time\": 12.600000000000001, \"seconds\": 10.824952519000135, \"edge_p99\": 1.1360219717025757, \"edge_max\": 2.103980541229248, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 3.0728742785868235e-06, \"stretching\": 0.13476359844207764, \"bending\": 0.03670361638069153, \"gravity\": 3.156930923461914, \"body_contact\": 0.001752579235471785, \"body_friction\": 4.753943358082324e-05, \"cloth_contact\": 0.00019378701108507812, \"cloth_friction\": 1.6435440556961112e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3840, \"time\": 12.8, \"seconds\": 10.888495814999942, \"edge_p99\": 1.1358795166015625, \"edge_max\": 2.0750677585601807, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 1.7861891592474421e-06, \"stretching\": 0.13549362123012543, \"bending\": 0.036862812936306, \"gravity\": 3.156315326690674, \"body_contact\": 0.0017902182880789042, \"body_friction\": 1.968404285435099e-05, \"cloth_contact\": 0.00017562569701112807, \"cloth_friction\": 1.1021315003745258e-05}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3870, \"time\": 12.9, \"seconds\": 10.9207150310001, \"edge_p99\": 1.135484218597412, \"edge_max\": 2.0846338272094727, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 1.7350052985420916e-06, \"stretching\": 0.13473671674728394, \"bending\": 0.036706749349832535, \"gravity\": 3.1559181213378906, \"body_contact\": 0.0016935702878981829, \"body_friction\": 1.9557177438400686e-05, \"cloth_contact\": 0.00016820625751279294, \"cloth_friction\": 1.137590516009368e-05}, \"body_max_depth_mm\": 0.0}"
+      ],
+      "metrics.jsonl_count": 65,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 4.103453363999961,
+        "edge_p99": 1.1140992641448975,
+        "edge_max": 1.386993169784546,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 0.001196030410937965,
+          "stretching": 0.12466586381196976,
+          "bending": 0.028473621234297752,
+          "gravity": 3.788555383682251,
+          "body_contact": 0.0007641477277502418,
+          "body_friction": 0.0005352146690711379,
+          "cloth_contact": 0.0006065795896574855,
+          "cloth_friction": 0.0014237575232982635
+        },
+        "body_max_depth_mm": 0.0
+      },
+      "metrics.jsonl_last": {
+        "step": 3870,
+        "time": 12.9,
+        "seconds": 10.9207150310001,
+        "edge_p99": 1.135484218597412,
+        "edge_max": 2.0846338272094727,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 1.7350052985420916e-06,
+          "stretching": 0.13473671674728394,
+          "bending": 0.036706749349832535,
+          "gravity": 3.1559181213378906,
+          "body_contact": 0.0016935702878981829,
+          "body_friction": 1.9557177438400686e-05,
+          "cloth_contact": 0.00016820625751279294,
+          "cloth_friction": 1.137590516009368e-05
+        },
+        "body_max_depth_mm": 0.0
+      },
+      "max_body_depth_mm_all": 5.226,
+      "mean_body_depth_mm_all": 0.335,
+      "max_edge_ratio_all": 5.6336,
+      "max_edge_p99_all": 1.4521,
+      "max_bad_edge_frac_all": 9.7e-05,
+      "steady_ms_per_substep": 1.789,
+      "steady_ms_per_30fps_frame": 17.893,
+      "steady_30fps_fps": 55.89,
+      "steady_realtime_factor": 1.863,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          388,
+          20832,
+          3
+        ],
+        "body_positions": [
+          388,
+          6890,
+          3
+        ],
+        "faces": [
+          40889,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          20832
+        ],
+        "saved_steps": [
+          388
+        ],
+        "times": [
+          388
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 10488,
+        "1": 10344
+      }
+    },
+    "two-layers": {
+      "exit_code": 0,
+      "wall_seconds": 11.544,
+      "peak_vram_mib": 1616,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 3420, \"time\": 11.4, \"seconds\": 6.932892694000202, \"edge_p99\": 1.1732802391052246, \"edge_max\": 1.904758334159851, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0003428639320190996, \"stretching\": 0.2285645455121994, \"bending\": 0.016140645369887352, \"gravity\": 4.032055377960205, \"body_contact\": 0.001019173301756382, \"body_friction\": 0.001499209669418633, \"cloth_contact\": 0.00021144210768397897, \"cloth_friction\": 0.002661848673596978}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3480, \"time\": 11.600000000000001, \"seconds\": 7.0398126080001475, \"edge_p99\": 1.1398448944091797, \"edge_max\": 1.6611157655715942, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0002535745152272284, \"stretching\": 0.15003100037574768, \"bending\": 0.015548908151686192, \"gravity\": 3.871835947036743, \"body_contact\": 0.0007804951164871454, \"body_friction\": 0.001530699199065566, \"cloth_contact\": 0.0001478815102018416, \"cloth_friction\": 0.00048230693209916353}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3540, \"time\": 11.8, \"seconds\": 7.1599850550001065, \"edge_p99\": 1.1388009786605835, \"edge_max\": 1.5864437818527222, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0010125850094482303, \"stretching\": 0.15089863538742065, \"bending\": 0.01894843392074108, \"gravity\": 3.6502022743225098, \"body_contact\": 0.0013605025596916676, \"body_friction\": 0.003769463626667857, \"cloth_contact\": 0.001100456458516419, \"cloth_friction\": 0.003968444652855396}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3600, \"time\": 12.0, \"seconds\": 7.299127199000168, \"edge_p99\": 1.2154059410095215, \"edge_max\": 2.2460577487945557, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.001213715528137982, \"stretching\": 0.32310885190963745, \"bending\": 0.020808635279536247, \"gravity\": 3.612147569656372, \"body_contact\": 0.001774840522557497, \"body_friction\": 0.002813108963891864, \"cloth_contact\": 0.0009444691822864115, \"cloth_friction\": 0.0029777223244309425}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3660, \"time\": 12.200000000000001, \"seconds\": 7.4148133770002005, \"edge_p99\": 1.1771972179412842, \"edge_max\": 1.706488847732544, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0010835988214239478, \"stretching\": 0.24501943588256836, \"bending\": 0.02153824269771576, \"gravity\": 3.4810986518859863, \"body_contact\": 0.0015636872267350554, \"body_friction\": 0.00074402941390872, \"cloth_contact\": 0.0016529425047338009, \"cloth_friction\": 0.003863084362819791}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3720, \"time\": 12.4, \"seconds\": 7.553070152000146, \"edge_p99\": 1.2882554531097412, \"edge_max\": 2.248645782470703, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0026044538244605064, \"stretching\": 0.4771246910095215, \"bending\": 0.021678529679775238, \"gravity\": 3.5672457218170166, \"body_contact\": 0.00443227868527174, \"body_friction\": 0.003820626065135002, \"cloth_contact\": 0.0028516887687146664, \"cloth_friction\": 0.01371773611754179}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3780, \"time\": 12.600000000000001, \"seconds\": 7.718015368000124, \"edge_p99\": 1.6115038394927979, \"edge_max\": 3.518338203430176, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0007333187968470156, \"stretching\": 1.8960140943527222, \"bending\": 0.020265880972146988, \"gravity\": 3.759697914123535, \"body_contact\": 0.004678240045905113, \"body_friction\": 0.003349225502461195, \"cloth_contact\": 0.0032981554977595806, \"cloth_friction\": 0.016669444739818573}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3840, \"time\": 12.8, \"seconds\": 7.864691722000089, \"edge_p99\": 1.449825406074524, \"edge_max\": 3.231442928314209, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0010777651332318783, \"stretching\": 1.2824878692626953, \"bending\": 0.023890167474746704, \"gravity\": 3.9260663986206055, \"body_contact\": 0.0035426404792815447, \"body_friction\": 0.005480398889631033, \"cloth_contact\": 0.003298028139397502, \"cloth_friction\": 0.01136794127523899}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3900, \"time\": 13.0, \"seconds\": 7.9984534690001965, \"edge_p99\": 1.284105896949768, \"edge_max\": 2.900668144226074, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0006283444236032665, \"stretching\": 0.5603829622268677, \"bending\": 0.029665004462003708, \"gravity\": 3.9824180603027344, \"body_contact\": 0.0020810444839298725, \"body_friction\": 0.0028186971321702003, \"cloth_contact\": 0.0014384815003722906, \"cloth_friction\": 0.0027447473257780075}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 3960, \"time\": 13.200000000000001, \"seconds\": 8.110929562000138, \"edge_p99\": 1.2385873794555664, \"edge_max\": 2.612478494644165, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.00028082227800041437, \"stretching\": 0.41364961862564087, \"bending\": 0.026421543210744858, \"gravity\": 3.9653563499450684, \"body_contact\": 0.0016736938850954175, \"body_friction\": 0.0010979936923831701, \"cloth_contact\": 0.001011350774206221, \"cloth_friction\": 0.0010933589655905962}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 4020, \"time\": 13.4, \"seconds\": 8.216505103000145, \"edge_p99\": 1.2205413579940796, \"edge_max\": 2.4368157386779785, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.0001847288222052157, \"stretching\": 0.3407002091407776, \"bending\": 0.022417210042476654, \"gravity\": 3.9302940368652344, \"body_contact\": 0.0015230413991957903, \"body_friction\": 0.000418409937992692, \"cloth_contact\": 0.0008451617904938757, \"cloth_friction\": 0.00040251784957945347}, \"body_max_depth_mm\": 0.0}",
+        "{\"step\": 4040, \"time\": 13.466666666666667, \"seconds\": 8.255125806000024, \"edge_p99\": 1.2173035144805908, \"edge_max\": 2.415825843811035, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.00013167085126042366, \"stretching\": 0.3313904404640198, \"bending\": 0.022527802735567093, \"gravity\": 3.9463298320770264, \"body_contact\": 0.001510533969849348, \"body_friction\": 0.0003426822950132191, \"cloth_contact\": 0.0008743512444198132, \"cloth_friction\": 0.0004312893725000322}, \"body_max_depth_mm\": 0.0}"
+      ],
+      "metrics.jsonl_count": 68,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 2.045678858000201,
+        "edge_p99": 1.0943577289581299,
+        "edge_max": 1.4935264587402344,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 8.278718451038003e-05,
+          "stretching": 0.07551564276218414,
+          "bending": 0.011493289843201637,
+          "gravity": 4.255541801452637,
+          "body_contact": 0.0005489343893714249,
+          "body_friction": 0.00024228377151302993,
+          "cloth_contact": 0.00011259532038820907,
+          "cloth_friction": 6.279080116655678e-05
+        },
+        "body_max_depth_mm": 0.0
+      },
+      "metrics.jsonl_last": {
+        "step": 4040,
+        "time": 13.466666666666667,
+        "seconds": 8.255125806000024,
+        "edge_p99": 1.2173035144805908,
+        "edge_max": 2.415825843811035,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 0.00013167085126042366,
+          "stretching": 0.3313904404640198,
+          "bending": 0.022527802735567093,
+          "gravity": 3.9463298320770264,
+          "body_contact": 0.001510533969849348,
+          "body_friction": 0.0003426822950132191,
+          "cloth_contact": 0.0008743512444198132,
+          "cloth_friction": 0.0004312893725000322
+        },
+        "body_max_depth_mm": 0.0
+      },
+      "max_body_depth_mm_all": 4.461,
+      "mean_body_depth_mm_all": 0.185,
+      "max_edge_ratio_all": 3.5183,
+      "max_edge_p99_all": 1.6115,
+      "max_bad_edge_frac_all": 0.0,
+      "steady_ms_per_substep": 1.56,
+      "steady_ms_per_30fps_frame": 15.602,
+      "steady_30fps_fps": 64.1,
+      "steady_realtime_factor": 2.137,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          405,
+          23059,
+          3
+        ],
+        "body_positions": [
+          405,
+          6890,
+          3
+        ],
+        "faces": [
+          45411,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          23059
+        ],
+        "saved_steps": [
+          405
+        ],
+        "times": [
+          405
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 11408,
+        "1": 11651
+      }
+    },
+    "breakdancing": {
+      "exit_code": 0,
+      "wall_seconds": 57.036,
+      "peak_vram_mib": 3196,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 10620, \"time\": 35.400000000000006, \"seconds\": 50.722765552000055, \"edge_p99\": 1.1689183712005615, \"edge_max\": 1.6666373014450073, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 15.349043533205986, \"body_target_mean_mm\": 0.19234779477119446, \"body_target_rms_mm\": 0.7387632727622986, \"body_target_p99_mm\": 3.9540202617645264, \"body_target_max_mm\": 12.544902801513672, \"body_edge_max\": 1.0209542512893677, \"joint_detections\": 15}",
+        "{\"step\": 10680, \"time\": 35.6, \"seconds\": 51.02281587099992, \"edge_p99\": 1.2631406784057617, \"edge_max\": 2.011929988861084, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 10.980464518070221, \"body_target_mean_mm\": 1.0249831676483154, \"body_target_rms_mm\": 3.4091379642486572, \"body_target_p99_mm\": 16.920520782470703, \"body_target_max_mm\": 38.71143341064453, \"body_edge_max\": 1.1618058681488037, \"joint_detections\": 11}",
+        "{\"step\": 10740, \"time\": 35.800000000000004, \"seconds\": 51.31762232799997, \"edge_p99\": 1.257062315940857, \"edge_max\": 1.8989423513412476, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 14.566849917173386, \"body_target_mean_mm\": 0.31445473432540894, \"body_target_rms_mm\": 1.1949647665023804, \"body_target_p99_mm\": 6.76439094543457, \"body_target_max_mm\": 15.267815589904785, \"body_edge_max\": 1.0469615459442139, \"joint_detections\": 14}",
+        "{\"step\": 10800, \"time\": 36.0, \"seconds\": 51.573368458000004, \"edge_p99\": 1.2126301527023315, \"edge_max\": 1.6849658489227295, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 4.166023805737495, \"body_target_mean_mm\": 0.1399705410003662, \"body_target_rms_mm\": 0.5657933354377747, \"body_target_p99_mm\": 3.3516905307769775, \"body_target_max_mm\": 8.383667945861816, \"body_edge_max\": 1.0358147621154785, \"joint_detections\": 6}",
+        "{\"step\": 10860, \"time\": 36.2, \"seconds\": 51.784100781999996, \"edge_p99\": 1.192993402481079, \"edge_max\": 1.6965389251708984, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 1.8191293347626925, \"body_target_mean_mm\": 0.11877431720495224, \"body_target_rms_mm\": 0.5725273489952087, \"body_target_p99_mm\": 2.9020307064056396, \"body_target_max_mm\": 8.917634963989258, \"body_edge_max\": 1.0132651329040527, \"joint_detections\": 3}",
+        "{\"step\": 10920, \"time\": 36.400000000000006, \"seconds\": 51.981232770999895, \"edge_p99\": 1.2084062099456787, \"edge_max\": 1.7577602863311768, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 4.268143326044083, \"body_target_mean_mm\": 0.15173329412937164, \"body_target_rms_mm\": 0.6296568512916565, \"body_target_p99_mm\": 3.332965612411499, \"body_target_max_mm\": 8.31009292602539, \"body_edge_max\": 1.0268301963806152, \"joint_detections\": 5}",
+        "{\"step\": 10980, \"time\": 36.6, \"seconds\": 52.17959902999996, \"edge_p99\": 1.20901620388031, \"edge_max\": 1.822151780128479, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 2.9607650358229876, \"body_target_mean_mm\": 0.3306434750556946, \"body_target_rms_mm\": 1.243477463722229, \"body_target_p99_mm\": 7.103683948516846, \"body_target_max_mm\": 15.62605094909668, \"body_edge_max\": 1.0640555620193481, \"joint_detections\": 4}",
+        "{\"step\": 11040, \"time\": 36.800000000000004, \"seconds\": 52.379505338999934, \"edge_p99\": 1.1981137990951538, \"edge_max\": 1.8342559337615967, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 1.076569315046072, \"body_target_mean_mm\": 0.2156774252653122, \"body_target_rms_mm\": 0.8314729332923889, \"body_target_p99_mm\": 4.137324333190918, \"body_target_max_mm\": 13.154644966125488, \"body_edge_max\": 1.126233696937561, \"joint_detections\": 2}",
+        "{\"step\": 11100, \"time\": 37.0, \"seconds\": 52.56464200100004, \"edge_p99\": 1.1960620880126953, \"edge_max\": 1.8281476497650146, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 0.4039948689751327, \"body_target_mean_mm\": 0.17549952864646912, \"body_target_rms_mm\": 0.659898042678833, \"body_target_p99_mm\": 3.870122194290161, \"body_target_max_mm\": 7.860968589782715, \"body_edge_max\": 1.019187331199646, \"joint_detections\": 2}",
+        "{\"step\": 11160, \"time\": 37.2, \"seconds\": 52.75816107799983, \"edge_p99\": 1.1922041177749634, \"edge_max\": 1.825886845588684, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 0.3670713340397924, \"body_target_mean_mm\": 0.1766584813594818, \"body_target_rms_mm\": 0.66656494140625, \"body_target_p99_mm\": 3.902416706085205, \"body_target_max_mm\": 9.067218780517578, \"body_edge_max\": 1.0151774883270264, \"joint_detections\": 1}",
+        "{\"step\": 11220, \"time\": 37.400000000000006, \"seconds\": 52.94249988599995, \"edge_p99\": 1.1938329935073853, \"edge_max\": 1.8062591552734375, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 0.5478532402776182, \"body_target_mean_mm\": 0.18385878205299377, \"body_target_rms_mm\": 0.7037889957427979, \"body_target_p99_mm\": 3.965909957885742, \"body_target_max_mm\": 8.506268501281738, \"body_edge_max\": 1.0175323486328125, \"joint_detections\": 2}",
+        "{\"step\": 11240, \"time\": 37.46666666666667, \"seconds\": 53.00447597499988, \"edge_p99\": 1.1922094821929932, \"edge_max\": 1.7969542741775513, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 15, \"body_motion_max_mm\": 0.5148634663783014, \"body_target_mean_mm\": 0.18967396020889282, \"body_target_rms_mm\": 0.7233537435531616, \"body_target_p99_mm\": 3.995605707168579, \"body_target_max_mm\": 8.768875122070312, \"body_edge_max\": 1.0173782110214233, \"joint_detections\": 2}"
+      ],
+      "metrics.jsonl_count": 188,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 5.129523780999989,
+        "edge_p99": 1.2434980869293213,
+        "edge_max": 2.4798290729522705,
+        "bad_edge_fraction": 0.0,
+        "energy": {},
+        "body_max_depth_mm": 0.0,
+        "iterations": 15,
+        "body_motion_max_mm": 0.07236643432406709,
+        "body_target_mean_mm": 0.08845033496618271,
+        "body_target_rms_mm": 0.3749321699142456,
+        "body_target_p99_mm": 1.9396840333938599,
+        "body_target_max_mm": 5.117833614349365,
+        "body_edge_max": 1.0123093128204346,
+        "joint_detections": 3
+      },
+      "metrics.jsonl_last": {
+        "step": 11240,
+        "time": 37.46666666666667,
+        "seconds": 53.00447597499988,
+        "edge_p99": 1.1922094821929932,
+        "edge_max": 1.7969542741775513,
+        "bad_edge_fraction": 0.0,
+        "energy": {},
+        "body_max_depth_mm": 0.0,
+        "iterations": 15,
+        "body_motion_max_mm": 0.5148634663783014,
+        "body_target_mean_mm": 0.18967396020889282,
+        "body_target_rms_mm": 0.7233537435531616,
+        "body_target_p99_mm": 3.995605707168579,
+        "body_target_max_mm": 8.768875122070312,
+        "body_edge_max": 1.0173782110214233,
+        "joint_detections": 2
+      },
+      "max_body_depth_mm_all": 0.0,
+      "mean_body_depth_mm_all": 0.0,
+      "max_edge_ratio_all": 3.5863,
+      "max_edge_p99_all": 1.4477,
+      "max_bad_edge_frac_all": 0.0,
+      "steady_ms_per_substep": 4.282,
+      "steady_ms_per_30fps_frame": 42.822,
+      "steady_30fps_fps": 23.35,
+      "steady_realtime_factor": 0.778,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          1125,
+          14024,
+          3
+        ],
+        "body_positions": [
+          1125,
+          6892,
+          3
+        ],
+        "faces": [
+          27443,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          14024
+        ],
+        "saved_steps": [
+          1125
+        ],
+        "times": [
+          1125
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 2809,
+        "1": 8980,
+        "2": 2235
+      }
+    },
+    "basketball": {
+      "exit_code": 0,
+      "wall_seconds": 79.367,
+      "peak_vram_mib": 2664,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 11640, \"time\": 38.800000000000004, \"seconds\": 71.22527345200001, \"edge_p99\": 1.1615408658981323, \"edge_max\": 1.5890586376190186, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 7.630678825080395, \"body_target_mean_mm\": 0.07585985958576202, \"body_target_rms_mm\": 0.286416232585907, \"body_target_p99_mm\": 1.8220809698104858, \"body_target_max_mm\": 3.0014867782592773, \"body_edge_max\": 1.0159648656845093, \"joint_detections\": 11}",
+        "{\"step\": 11700, \"time\": 39.0, \"seconds\": 71.55019060799987, \"edge_p99\": 1.1458780765533447, \"edge_max\": 1.4842784404754639, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 6.892954930663109, \"body_target_mean_mm\": 0.0810733288526535, \"body_target_rms_mm\": 0.24891504645347595, \"body_target_p99_mm\": 1.2038673162460327, \"body_target_max_mm\": 3.503194808959961, \"body_edge_max\": 1.0178109407424927, \"joint_detections\": 8}",
+        "{\"step\": 11760, \"time\": 39.2, \"seconds\": 71.8879174839999, \"edge_p99\": 1.160807728767395, \"edge_max\": 1.5105780363082886, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 5.651704967021942, \"body_target_mean_mm\": 0.06611377745866776, \"body_target_rms_mm\": 0.28432130813598633, \"body_target_p99_mm\": 1.6936026811599731, \"body_target_max_mm\": 3.7060632705688477, \"body_edge_max\": 1.0191354751586914, \"joint_detections\": 10}",
+        "{\"step\": 11820, \"time\": 39.400000000000006, \"seconds\": 72.23018660399998, \"edge_p99\": 1.1409854888916016, \"edge_max\": 1.4712927341461182, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 10.865924879908562, \"body_target_mean_mm\": 0.06221737712621689, \"body_target_rms_mm\": 0.2593882083892822, \"body_target_p99_mm\": 1.4750858545303345, \"body_target_max_mm\": 3.4598796367645264, \"body_edge_max\": 1.0211760997772217, \"joint_detections\": 13}",
+        "{\"step\": 11880, \"time\": 39.6, \"seconds\": 72.60556081200002, \"edge_p99\": 1.1869505643844604, \"edge_max\": 1.5228502750396729, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 12.785403057932854, \"body_target_mean_mm\": 0.0789191797375679, \"body_target_rms_mm\": 0.2711763381958008, \"body_target_p99_mm\": 1.4512773752212524, \"body_target_max_mm\": 3.9369616508483887, \"body_edge_max\": 1.0186785459518433, \"joint_detections\": 11}",
+        "{\"step\": 11940, \"time\": 39.800000000000004, \"seconds\": 73.00194086800002, \"edge_p99\": 1.1780974864959717, \"edge_max\": 1.5750322341918945, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 21.84653840959072, \"body_target_mean_mm\": 0.10297533869743347, \"body_target_rms_mm\": 0.37993085384368896, \"body_target_p99_mm\": 2.3413710594177246, \"body_target_max_mm\": 3.9749228954315186, \"body_edge_max\": 1.029923915863037, \"joint_detections\": 21}",
+        "{\"step\": 12000, \"time\": 40.0, \"seconds\": 73.36192596000001, \"edge_p99\": 1.1941730976104736, \"edge_max\": 1.62360680103302, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 11.147195473313332, \"body_target_mean_mm\": 0.11441152542829514, \"body_target_rms_mm\": 0.3828589618206024, \"body_target_p99_mm\": 2.25523042678833, \"body_target_max_mm\": 4.547067642211914, \"body_edge_max\": 1.026453971862793, \"joint_detections\": 10}",
+        "{\"step\": 12060, \"time\": 40.2, \"seconds\": 73.70788641900003, \"edge_p99\": 1.1633423566818237, \"edge_max\": 1.607528567314148, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 6.732523906975985, \"body_target_mean_mm\": 0.0751868262887001, \"body_target_rms_mm\": 0.32327598333358765, \"body_target_p99_mm\": 1.9816546440124512, \"body_target_max_mm\": 4.201652526855469, \"body_edge_max\": 1.0323249101638794, \"joint_detections\": 10}",
+        "{\"step\": 12120, \"time\": 40.400000000000006, \"seconds\": 74.04537056100003, \"edge_p99\": 1.1362340450286865, \"edge_max\": 1.5502970218658447, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 13.718756847083569, \"body_target_mean_mm\": 0.07821609079837799, \"body_target_rms_mm\": 0.37906911969184875, \"body_target_p99_mm\": 1.985188603401184, \"body_target_max_mm\": 7.001965522766113, \"body_edge_max\": 1.045608401298523, \"joint_detections\": 10}",
+        "{\"step\": 12180, \"time\": 40.6, \"seconds\": 74.43367972600004, \"edge_p99\": 1.146889567375183, \"edge_max\": 1.5506619215011597, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 15.120022930204868, \"body_target_mean_mm\": 0.06126023828983307, \"body_target_rms_mm\": 0.24589505791664124, \"body_target_p99_mm\": 1.0626790523529053, \"body_target_max_mm\": 4.401365756988525, \"body_edge_max\": 1.0144484043121338, \"joint_detections\": 18}",
+        "{\"step\": 12240, \"time\": 40.800000000000004, \"seconds\": 74.80393036700002, \"edge_p99\": 1.1141029596328735, \"edge_max\": 1.526244878768921, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 13.160687871277332, \"body_target_mean_mm\": 0.09178091585636139, \"body_target_rms_mm\": 0.44570013880729675, \"body_target_p99_mm\": 2.1737513542175293, \"body_target_max_mm\": 8.23306941986084, \"body_edge_max\": 1.024010181427002, \"joint_detections\": 13}",
+        "{\"step\": 12260, \"time\": 40.86666666666667, \"seconds\": 74.91390088999992, \"edge_p99\": 1.1073311567306519, \"edge_max\": 1.4403542280197144, \"bad_edge_fraction\": 0.0, \"energy\": {}, \"body_max_depth_mm\": 0.0, \"iterations\": 20, \"body_motion_max_mm\": 9.368201717734337, \"body_target_mean_mm\": 0.09667810052633286, \"body_target_rms_mm\": 0.5373893976211548, \"body_target_p99_mm\": 2.3165624141693115, \"body_target_max_mm\": 10.872960090637207, \"body_edge_max\": 1.0398977994918823, \"joint_detections\": 10}"
+      ],
+      "metrics.jsonl_count": 205,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 1.8118993809998756,
+        "edge_p99": 1.1304646730422974,
+        "edge_max": 1.5588005781173706,
+        "bad_edge_fraction": 0.0,
+        "energy": {},
+        "body_max_depth_mm": 0.0,
+        "iterations": 20,
+        "body_motion_max_mm": 1.684940536506474,
+        "body_target_mean_mm": 0.03420558199286461,
+        "body_target_rms_mm": 0.1743585616350174,
+        "body_target_p99_mm": 0.41159388422966003,
+        "body_target_max_mm": 3.6941800117492676,
+        "body_edge_max": 1.008936882019043,
+        "joint_detections": 3
+      },
+      "metrics.jsonl_last": {
+        "step": 12260,
+        "time": 40.86666666666667,
+        "seconds": 74.91390088999992,
+        "edge_p99": 1.1073311567306519,
+        "edge_max": 1.4403542280197144,
+        "bad_edge_fraction": 0.0,
+        "energy": {},
+        "body_max_depth_mm": 0.0,
+        "iterations": 20,
+        "body_motion_max_mm": 9.368201717734337,
+        "body_target_mean_mm": 0.09667810052633286,
+        "body_target_rms_mm": 0.5373893976211548,
+        "body_target_p99_mm": 2.3165624141693115,
+        "body_target_max_mm": 10.872960090637207,
+        "body_edge_max": 1.0398977994918823,
+        "joint_detections": 10
+      },
+      "max_body_depth_mm_all": 0.0,
+      "mean_body_depth_mm_all": 0.0,
+      "max_edge_ratio_all": 2.1854,
+      "max_edge_p99_all": 1.2486,
+      "max_bad_edge_frac_all": 0.0,
+      "steady_ms_per_substep": 5.992,
+      "steady_ms_per_30fps_frame": 59.92,
+      "steady_30fps_fps": 16.69,
+      "steady_realtime_factor": 0.556,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          1227,
+          20969,
+          3
+        ],
+        "body_positions": [
+          1227,
+          6892,
+          3
+        ],
+        "faces": [
+          41127,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          20969
+        ],
+        "saved_steps": [
+          1227
+        ],
+        "times": [
+          1227
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 9180,
+        "1": 2809,
+        "2": 8980
+      }
+    },
+    "breakdancing_iter5": {
+      "exit_code": 0,
+      "wall_seconds": 137.581,
+      "peak_vram_mib": 4634,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 10620, \"time\": 35.400000000000006, \"seconds\": 115.05106538400014, \"edge_p99\": 88.80728149414062, \"edge_max\": 397.7283935546875, \"bad_edge_fraction\": 0.7189602851867676, \"energy\": {}, \"body_max_depth_mm\": 0.0019860509783029556, \"iterations\": 5, \"body_motion_max_mm\": 15.349043533205986, \"body_target_mean_mm\": 753.2127685546875, \"body_target_rms_mm\": 856.960205078125, \"body_target_p99_mm\": 2144.739013671875, \"body_target_max_mm\": 2562.73291015625, \"body_edge_max\": 289.0755920410156, \"joint_detections\": 79}",
+        "{\"step\": 10680, \"time\": 35.6, \"seconds\": 116.41436636499998, \"edge_p99\": 88.97821044921875, \"edge_max\": 397.7275085449219, \"bad_edge_fraction\": 0.7202141284942627, \"energy\": {}, \"body_max_depth_mm\": 0.0019954147282987833, \"iterations\": 5, \"body_motion_max_mm\": 10.980464518070221, \"body_target_mean_mm\": 621.5728149414062, \"body_target_rms_mm\": 694.1807861328125, \"body_target_p99_mm\": 1762.7518310546875, \"body_target_max_mm\": 2147.8798828125, \"body_edge_max\": 296.4020080566406, \"joint_detections\": 71}",
+        "{\"step\": 10740, \"time\": 35.800000000000004, \"seconds\": 118.36516404700001, \"edge_p99\": 92.62417602539062, \"edge_max\": 397.7054138183594, \"bad_edge_fraction\": 0.7289431691169739, \"energy\": {}, \"body_max_depth_mm\": 0.001998145366087556, \"iterations\": 5, \"body_motion_max_mm\": 14.566849917173386, \"body_target_mean_mm\": 504.52191162109375, \"body_target_rms_mm\": 565.5884399414062, \"body_target_p99_mm\": 1412.0330810546875, \"body_target_max_mm\": 1659.969970703125, \"body_edge_max\": 273.77069091796875, \"joint_detections\": 114}",
+        "{\"step\": 10800, \"time\": 36.0, \"seconds\": 119.90213995700014, \"edge_p99\": 99.62097930908203, \"edge_max\": 397.7015075683594, \"bad_edge_fraction\": 0.732728898525238, \"energy\": {}, \"body_max_depth_mm\": 0.015237885527312756, \"iterations\": 5, \"body_motion_max_mm\": 4.166023805737495, \"body_target_mean_mm\": 464.0904541015625, \"body_target_rms_mm\": 525.5799560546875, \"body_target_p99_mm\": 1240.845458984375, \"body_target_max_mm\": 1488.2940673828125, \"body_edge_max\": 246.88841247558594, \"joint_detections\": 61}",
+        "{\"step\": 10860, \"time\": 36.2, \"seconds\": 121.55784378299995, \"edge_p99\": 111.01770782470703, \"edge_max\": 464.3260498046875, \"bad_edge_fraction\": 0.7357913255691528, \"energy\": {}, \"body_max_depth_mm\": 0.002327254042029381, \"iterations\": 5, \"body_motion_max_mm\": 1.8191293347626925, \"body_target_mean_mm\": 419.84979248046875, \"body_target_rms_mm\": 486.94757080078125, \"body_target_p99_mm\": 1175.3409423828125, \"body_target_max_mm\": 1485.1915283203125, \"body_edge_max\": 232.6034698486328, \"joint_detections\": 68}",
+        "{\"step\": 10920, \"time\": 36.400000000000006, \"seconds\": 123.24432856800013, \"edge_p99\": 117.759033203125, \"edge_max\": 748.1007690429688, \"bad_edge_fraction\": 0.7434834241867065, \"energy\": {}, \"body_max_depth_mm\": 0.0022932784631848335, \"iterations\": 5, \"body_motion_max_mm\": 4.268143326044083, \"body_target_mean_mm\": 408.7676086425781, \"body_target_rms_mm\": 475.44921875, \"body_target_p99_mm\": 1162.8236083984375, \"body_target_max_mm\": 1502.3388671875, \"body_edge_max\": 226.3185272216797, \"joint_detections\": 60}",
+        "{\"step\": 10980, \"time\": 36.6, \"seconds\": 125.34368224200011, \"edge_p99\": 119.56843566894531, \"edge_max\": 781.0939331054688, \"bad_edge_fraction\": 0.7508379817008972, \"energy\": {}, \"body_max_depth_mm\": 0.004463986027985811, \"iterations\": 5, \"body_motion_max_mm\": 2.9607650358229876, \"body_target_mean_mm\": 398.48663330078125, \"body_target_rms_mm\": 465.9699401855469, \"body_target_p99_mm\": 1149.4130859375, \"body_target_max_mm\": 1501.558837890625, \"body_edge_max\": 225.24522399902344, \"joint_detections\": 60}",
+        "{\"step\": 11040, \"time\": 36.800000000000004, \"seconds\": 127.28499213200007, \"edge_p99\": 119.7020492553711, \"edge_max\": 505.7818908691406, \"bad_edge_fraction\": 0.7417954802513123, \"energy\": {}, \"body_max_depth_mm\": 0.002002751687541604, \"iterations\": 5, \"body_motion_max_mm\": 1.076569315046072, \"body_target_mean_mm\": 391.1153259277344, \"body_target_rms_mm\": 459.17694091796875, \"body_target_p99_mm\": 1151.0477294921875, \"body_target_max_mm\": 1493.7918701171875, \"body_edge_max\": 224.936279296875, \"joint_detections\": 90}",
+        "{\"step\": 11100, \"time\": 37.0, \"seconds\": 129.474793825, \"edge_p99\": 119.4770278930664, \"edge_max\": 505.7706298828125, \"bad_edge_fraction\": 0.7338622212409973, \"energy\": {}, \"body_max_depth_mm\": 0.003887604223564267, \"iterations\": 5, \"body_motion_max_mm\": 0.4039948689751327, \"body_target_mean_mm\": 383.0957336425781, \"body_target_rms_mm\": 452.3308410644531, \"body_target_p99_mm\": 1151.165283203125, \"body_target_max_mm\": 1493.2547607421875, \"body_edge_max\": 220.80116271972656, \"joint_detections\": 95}",
+        "{\"step\": 11160, \"time\": 37.2, \"seconds\": 131.18789881299995, \"edge_p99\": 119.38853454589844, \"edge_max\": 509.4283447265625, \"bad_edge_fraction\": 0.7311856746673584, \"energy\": {}, \"body_max_depth_mm\": 0.0022047802340239286, \"iterations\": 5, \"body_motion_max_mm\": 0.3670713340397924, \"body_target_mean_mm\": 364.4692687988281, \"body_target_rms_mm\": 438.44091796875, \"body_target_p99_mm\": 1150.5089111328125, \"body_target_max_mm\": 1492.3951416015625, \"body_edge_max\": 215.5988006591797, \"joint_detections\": 62}",
+        "{\"step\": 11220, \"time\": 37.400000000000006, \"seconds\": 132.85481508700013, \"edge_p99\": 121.24224853515625, \"edge_max\": 510.2214660644531, \"bad_edge_fraction\": 0.7322707772254944, \"energy\": {}, \"body_max_depth_mm\": 0.0021382130216807127, \"iterations\": 5, \"body_motion_max_mm\": 0.5478532402776182, \"body_target_mean_mm\": 362.67840576171875, \"body_target_rms_mm\": 435.9663391113281, \"body_target_p99_mm\": 1151.123046875, \"body_target_max_mm\": 1484.9971923828125, \"body_edge_max\": 216.01710510253906, \"joint_detections\": 88}",
+        "{\"step\": 11240, \"time\": 37.46666666666667, \"seconds\": 133.57235506300003, \"edge_p99\": 120.92060852050781, \"edge_max\": 510.5666809082031, \"bad_edge_fraction\": 0.7334040999412537, \"energy\": {}, \"body_max_depth_mm\": 0.002034486038610339, \"iterations\": 5, \"body_motion_max_mm\": 0.5148634663783014, \"body_target_mean_mm\": 362.4234313964844, \"body_target_rms_mm\": 435.43780517578125, \"body_target_p99_mm\": 1152.0103759765625, \"body_target_max_mm\": 1481.6378173828125, \"body_edge_max\": 216.3411407470703, \"joint_detections\": 98}"
+      ],
+      "metrics.jsonl_count": 188,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 0.7077712929999507,
+        "edge_p99": 1.24527907371521,
+        "edge_max": 2.534755229949951,
+        "bad_edge_fraction": 0.0,
+        "energy": {},
+        "body_max_depth_mm": 0.0,
+        "iterations": 5,
+        "body_motion_max_mm": 0.07236643432406709,
+        "body_target_mean_mm": 0.08707661926746368,
+        "body_target_rms_mm": 0.36982089281082153,
+        "body_target_p99_mm": 1.8644306659698486,
+        "body_target_max_mm": 5.144040584564209,
+        "body_edge_max": 1.0112168788909912,
+        "joint_detections": 3
+      },
+      "metrics.jsonl_last": {
+        "step": 11240,
+        "time": 37.46666666666667,
+        "seconds": 133.57235506300003,
+        "edge_p99": 120.92060852050781,
+        "edge_max": 510.5666809082031,
+        "bad_edge_fraction": 0.7334040999412537,
+        "energy": {},
+        "body_max_depth_mm": 0.002034486038610339,
+        "iterations": 5,
+        "body_motion_max_mm": 0.5148634663783014,
+        "body_target_mean_mm": 362.4234313964844,
+        "body_target_rms_mm": 435.43780517578125,
+        "body_target_p99_mm": 1152.0103759765625,
+        "body_target_max_mm": 1481.6378173828125,
+        "body_edge_max": 216.3411407470703,
+        "joint_detections": 98
+      },
+      "max_body_depth_mm_all": 0.286,
+      "mean_body_depth_mm_all": 0.011,
+      "max_edge_ratio_all": 781.0939,
+      "max_edge_p99_all": 121.2422,
+      "max_bad_edge_frac_all": 0.763546,
+      "steady_ms_per_substep": 11.884,
+      "steady_ms_per_30fps_frame": 118.841,
+      "steady_30fps_fps": 8.41,
+      "steady_realtime_factor": 0.28,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          1125,
+          14024,
+          3
+        ],
+        "body_positions": [
+          1125,
+          6892,
+          3
+        ],
+        "faces": [
+          27443,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          14024
+        ],
+        "saved_steps": [
+          1125
+        ],
+        "times": [
+          1125
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 2809,
+        "1": 8980,
+        "2": 2235
+      }
+    },
+    "breakdancing_rigid": {
+      "exit_code": 0,
+      "wall_seconds": 44.731,
+      "peak_vram_mib": 1692,
+      "files": [
+        "infer_stdout.log",
+        "metrics.jsonl",
+        "plan.yaml",
+        "result.json",
+        "rollout.npz"
+      ],
+      "stdout_tail": [
+        "{\"step\": 10620, \"time\": 35.400000000000006, \"seconds\": 38.55624870999986, \"edge_p99\": 1.237980842590332, \"edge_max\": 1.917104959487915, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.014017686247825623, \"stretching\": 0.29894787073135376, \"bending\": 0.043776899576187134, \"gravity\": 3.2960479259490967, \"body_contact\": 0.43790462613105774, \"body_friction\": 0.037104398012161255, \"cloth_contact\": 0.11448953300714493, \"cloth_friction\": 0.03954670950770378, \"stitch\": 0.0, \"attachment\": 0.003368122735992074}, \"body_max_depth_mm\": 8.047287940979004}",
+        "{\"step\": 10680, \"time\": 35.6, \"seconds\": 38.82683474099986, \"edge_p99\": 1.3646705150604248, \"edge_max\": 3.4475619792938232, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.049693744629621506, \"stretching\": 0.5495357513427734, \"bending\": 0.04689008742570877, \"gravity\": 3.600339889526367, \"body_contact\": 0.2907404601573944, \"body_friction\": 0.09194381535053253, \"cloth_contact\": 0.06700269877910614, \"cloth_friction\": 0.07215464115142822, \"stitch\": 0.0, \"attachment\": 0.002706932369619608}, \"body_max_depth_mm\": 11.760594367980957}",
+        "{\"step\": 10740, \"time\": 35.800000000000004, \"seconds\": 39.10059348300001, \"edge_p99\": 1.4242539405822754, \"edge_max\": 4.385260581970215, \"bad_edge_fraction\": 4.822647315450013e-05, \"energy\": {\"inertia\": 0.022393740713596344, \"stretching\": 0.5402367115020752, \"bending\": 0.05063755065202713, \"gravity\": 3.509547233581543, \"body_contact\": 0.19300338625907898, \"body_friction\": 0.050283923745155334, \"cloth_contact\": 0.04570925235748291, \"cloth_friction\": 0.08812198787927628, \"stitch\": 0.0, \"attachment\": 0.0027414760552346706}, \"body_max_depth_mm\": 7.522872447967529}",
+        "{\"step\": 10800, \"time\": 36.0, \"seconds\": 39.35677581200002, \"edge_p99\": 1.3704478740692139, \"edge_max\": 4.031072616577148, \"bad_edge_fraction\": 2.4113236577250063e-05, \"energy\": {\"inertia\": 0.012489492073655128, \"stretching\": 0.4423118829727173, \"bending\": 0.04440043494105339, \"gravity\": 3.212447166442871, \"body_contact\": 0.2860684394836426, \"body_friction\": 0.04378550499677658, \"cloth_contact\": 0.06814241409301758, \"cloth_friction\": 0.03606918454170227, \"stitch\": 0.0, \"attachment\": 0.0016308939084410667}, \"body_max_depth_mm\": 6.0262627601623535}",
+        "{\"step\": 10860, \"time\": 36.2, \"seconds\": 39.54459212300003, \"edge_p99\": 1.3386743068695068, \"edge_max\": 4.479897499084473, \"bad_edge_fraction\": 4.822647315450013e-05, \"energy\": {\"inertia\": 0.0005263006314635277, \"stretching\": 0.34479448199272156, \"bending\": 0.03532230108976364, \"gravity\": 3.267519474029541, \"body_contact\": 0.384559690952301, \"body_friction\": 0.00840759091079235, \"cloth_contact\": 0.07853083312511444, \"cloth_friction\": 0.005697945598512888, \"stitch\": 0.0, \"attachment\": 0.0016600515227764845}, \"body_max_depth_mm\": 5.235140323638916}",
+        "{\"step\": 10920, \"time\": 36.400000000000006, \"seconds\": 39.70961746599983, \"edge_p99\": 1.3550165891647339, \"edge_max\": 4.274561405181885, \"bad_edge_fraction\": 2.4113236577250063e-05, \"energy\": {\"inertia\": 0.0011011461028829217, \"stretching\": 0.3692971467971802, \"bending\": 0.03233641758561134, \"gravity\": 3.2576088905334473, \"body_contact\": 0.5812603235244751, \"body_friction\": 0.02442895621061325, \"cloth_contact\": 0.11894717812538147, \"cloth_friction\": 0.017482927069067955, \"stitch\": 0.0, \"attachment\": 0.0016494342125952244}, \"body_max_depth_mm\": 3.9815776348114014}",
+        "{\"step\": 10980, \"time\": 36.6, \"seconds\": 39.888336840999955, \"edge_p99\": 1.373091220855713, \"edge_max\": 2.6660995483398438, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.005807639565318823, \"stretching\": 0.30583083629608154, \"bending\": 0.030083315446972847, \"gravity\": 3.2528390884399414, \"body_contact\": 0.44718313217163086, \"body_friction\": 0.007458621170371771, \"cloth_contact\": 0.08905430883169174, \"cloth_friction\": 0.01297884900122881, \"stitch\": 0.0, \"attachment\": 0.08394820988178253}, \"body_max_depth_mm\": 5.3819122314453125}",
+        "{\"step\": 11040, \"time\": 36.800000000000004, \"seconds\": 40.080007712999986, \"edge_p99\": 1.3594334125518799, \"edge_max\": 2.6305789947509766, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.007049154490232468, \"stretching\": 0.37249332666397095, \"bending\": 0.030061587691307068, \"gravity\": 3.2346701622009277, \"body_contact\": 0.6029537916183472, \"body_friction\": 0.015912644565105438, \"cloth_contact\": 0.11023999750614166, \"cloth_friction\": 0.01833207905292511, \"stitch\": 0.0, \"attachment\": 0.016547931358218193}, \"body_max_depth_mm\": 4.379330635070801}",
+        "{\"step\": 11100, \"time\": 37.0, \"seconds\": 40.26894187799985, \"edge_p99\": 1.3466356992721558, \"edge_max\": 2.568311929702759, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.01058981753885746, \"stretching\": 0.30668556690216064, \"bending\": 0.02785424515604973, \"gravity\": 3.227445363998413, \"body_contact\": 0.5260099768638611, \"body_friction\": 0.007441001944243908, \"cloth_contact\": 0.09610791504383087, \"cloth_friction\": 0.009627709165215492, \"stitch\": 0.0, \"attachment\": 0.016208278015255928}, \"body_max_depth_mm\": 5.647071838378906}",
+        "{\"step\": 11160, \"time\": 37.2, \"seconds\": 40.45515423400002, \"edge_p99\": 1.3497363328933716, \"edge_max\": 2.5341763496398926, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.009294998832046986, \"stretching\": 0.30446556210517883, \"bending\": 0.026282913982868195, \"gravity\": 3.2239160537719727, \"body_contact\": 0.5069328546524048, \"body_friction\": 0.004248397424817085, \"cloth_contact\": 0.09258434921503067, \"cloth_friction\": 0.0070906211622059345, \"stitch\": 0.0, \"attachment\": 0.013374295085668564}, \"body_max_depth_mm\": 5.031011581420898}",
+        "{\"step\": 11220, \"time\": 37.400000000000006, \"seconds\": 40.64970544599987, \"edge_p99\": 1.3467239141464233, \"edge_max\": 2.5161397457122803, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.00973608996719122, \"stretching\": 0.31076812744140625, \"bending\": 0.02592598833143711, \"gravity\": 3.228027105331421, \"body_contact\": 0.4089708626270294, \"body_friction\": 0.0059305219911038876, \"cloth_contact\": 0.07702614367008209, \"cloth_friction\": 0.008936382830142975, \"stitch\": 0.0, \"attachment\": 0.015215247869491577}, \"body_max_depth_mm\": 5.2535080909729}",
+        "{\"step\": 11240, \"time\": 37.46666666666667, \"seconds\": 40.713907872999926, \"edge_p99\": 1.3430837392807007, \"edge_max\": 2.5079433917999268, \"bad_edge_fraction\": 0.0, \"energy\": {\"inertia\": 0.009220588020980358, \"stretching\": 0.3135279417037964, \"bending\": 0.025968480855226517, \"gravity\": 3.229057788848877, \"body_contact\": 0.39011526107788086, \"body_friction\": 0.005196250509470701, \"cloth_contact\": 0.07751600444316864, \"cloth_friction\": 0.007685049436986446, \"stitch\": 0.0, \"attachment\": 0.014764620922505856}, \"body_max_depth_mm\": 5.291225433349609}"
+      ],
+      "metrics.jsonl_count": 188,
+      "metrics.jsonl_first": {
+        "step": 60,
+        "time": 0.2,
+        "seconds": 0.8134364719999212,
+        "edge_p99": 1.2468986511230469,
+        "edge_max": 2.4938113689422607,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 0.0005219979211688042,
+          "stretching": 0.18815627694129944,
+          "bending": 0.03270114213228226,
+          "gravity": 3.2068538665771484,
+          "body_contact": 0.09057577699422836,
+          "body_friction": 0.0005877186777070165,
+          "cloth_contact": 0.05248486250638962,
+          "cloth_friction": 0.0007231209892779589,
+          "stitch": 0.0,
+          "attachment": 0.0015443827724084258
+        },
+        "body_max_depth_mm": 1.9293608665466309
+      },
+      "metrics.jsonl_last": {
+        "step": 11240,
+        "time": 37.46666666666667,
+        "seconds": 40.713907872999926,
+        "edge_p99": 1.3430837392807007,
+        "edge_max": 2.5079433917999268,
+        "bad_edge_fraction": 0.0,
+        "energy": {
+          "inertia": 0.009220588020980358,
+          "stretching": 0.3135279417037964,
+          "bending": 0.025968480855226517,
+          "gravity": 3.229057788848877,
+          "body_contact": 0.39011526107788086,
+          "body_friction": 0.005196250509470701,
+          "cloth_contact": 0.07751600444316864,
+          "cloth_friction": 0.007685049436986446,
+          "stitch": 0.0,
+          "attachment": 0.014764620922505856
+        },
+        "body_max_depth_mm": 5.291225433349609
+      },
+      "max_body_depth_mm_all": 12.742,
+      "mean_body_depth_mm_all": 4.747,
+      "max_edge_ratio_all": 5.1689,
+      "max_edge_p99_all": 1.5208,
+      "max_bad_edge_frac_all": 9.6e-05,
+      "steady_ms_per_substep": 3.569,
+      "steady_ms_per_30fps_frame": 35.689,
+      "steady_30fps_fps": 28.02,
+      "steady_realtime_factor": 0.934,
+      "npz_name": "rollout.npz",
+      "npz_shapes": {
+        "positions": [
+          1125,
+          14024,
+          3
+        ],
+        "body_positions": [
+          1125,
+          6892,
+          3
+        ],
+        "faces": [
+          27443,
+          3
+        ],
+        "body_faces": [
+          13776,
+          3
+        ],
+        "component_id": [
+          14024
+        ],
+        "saved_steps": [
+          1125
+        ],
+        "times": [
+          1125
+        ],
+        "dt": [],
+        "metadata_json": []
+      },
+      "garment_layers": {
+        "0": 2809,
+        "1": 8980,
+        "2": 2235
+      }
+    }
+  }
+}
